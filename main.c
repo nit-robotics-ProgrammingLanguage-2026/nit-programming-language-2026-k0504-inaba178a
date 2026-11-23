@@ -13,4 +13,5 @@ int main(void)
         printf("NG"); //条件を満たさなければNGが表示される
     }
     return 0;
+    
 }
