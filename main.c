@@ -8,7 +8,7 @@ int main(void)
     {
         printf("OK"); //条件を満たせばOKが表示される
     }
-    else;
+    else
     {
         printf("NG"); //条件を満たさなければNGが表示される
     }
